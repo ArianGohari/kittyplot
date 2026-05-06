@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kittyplot"
+version = "0.1.0"
+description = "Matplotlib for terminals supporting the Kitty graphics protocol"
+requires-python = ">=3.9"
+dependencies = ["matplotlib"]
+
+[project.optional-dependencies]
+dracula = ["matplotlib-dracula"]

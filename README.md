@@ -1,6 +1,6 @@
 # kittyplot
 
-Matplotlib configured for terminals that support the [Kitty graphics protocol](https://sw.kovidgoyal.net/kitty/graphics-protocol/) — such as [Kitty](https://sw.kovidgoyal.net/kitty/) and [Ghostty](https://ghostty.org).
+Matplotlib configured for terminals that support the kitty graphics protocol, such as [kitty](https://sw.kovidgoyal.net/kitty/) and [Ghostty](https://ghostty.org).
 
 ## Usage
 

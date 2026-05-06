@@ -12,7 +12,7 @@ from matplotlib import rcParams  # noqa: F401
 _fit_terminal = False
 
 
-def configure(theme=None, transparent=True, fit_terminal=False):
+def configure(theme=None, transparent=False, fit_terminal=False):
     global _fit_terminal
     _fit_terminal = fit_terminal
     if theme is not None:
